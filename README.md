@@ -29,7 +29,7 @@ There is no account with us, and we do not hold your records.
 
 ## Download
 
-Downloads are on the [Releases](../../releases) page. If nothing is listed there yet, the first version is still being checked.
+Downloads are on the [Releases](../../releases) page.
 
 **Android**
 
