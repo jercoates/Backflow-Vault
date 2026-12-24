@@ -37,6 +37,8 @@ Downloads are on the [Releases](../../releases) page. If nothing is listed there
 2. Open it. Android will ask you to allow installs from your browser. Allow it, then press **Install**.
 3. If it says **App not installed**, an older copy may be on the phone. Do not remove the old copy until you have a backup you have checked, because removing it deletes its records.
 
+**New installs start in Test mode.** Every email the app sends comes to you, not to your customers or water systems, and the home screen says **TEST MODE**. When you have watched it work and are ready to send for real, open the menu, then **Settings**, **Test mode**, and turn off **Send everything to me instead**.
+
 **Windows**
 
 1. Download the file ending in `setup.exe` and open it.
