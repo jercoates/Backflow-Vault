@@ -54,7 +54,7 @@ Email jercoatesapps@gmail.com, or open an issue on this page. Say which app and 
 
 ## Terms and privacy
 
-- [Terms and disclaimer](https://jercoates.github.io/Backflow-Vault/terms.html). The apps are provided as is, with no warranty.
-- [Privacy policy](https://jercoates.github.io/Backflow-Vault/privacy.html)
+- [Terms and disclaimer](https://backflowvault.jercoates.us/terms.html). The apps are provided as is, with no warranty.
+- [Privacy policy](https://backflowvault.jercoates.us/privacy.html)
 
 This project holds the web pages and downloads only. The source code is not published. All rights reserved.
